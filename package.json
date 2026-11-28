@@ -1,0 +1,18 @@
+{
+  "name": "propedge-jquerymobile-propfirm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "propedge/server.js",
+  "scripts": {
+    "start": "node propedge/server.js",
+    "test": "node propedge/scripts/api-test.js",
+    "reset": "node propedge/scripts/reset.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

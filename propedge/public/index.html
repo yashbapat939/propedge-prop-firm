@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>PropEdge - Get Funded to Trade</title>
+<link rel="stylesheet" href="vendor/jqm/jquery.mobile-1.4.3.min.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ============================================================ HOME -->
+<div data-role="page" id="home" class="pf-page" data-pf-kind="public">
+<div role="main" class="ui-content"><div class="pf-content">
+
+  <section class="pf-hero">
+    <div>
+      <span class="pf-eyebrow">Funded trading challenges</span>
+      <h1>Trade bigger.<br>Prove your edge.<br><em>Get funded.</em></h1>
+      <p>Pass a PropEdge evaluation and trade our capital. Keep up to 90% of the profit you make, with daily payouts on request once you're funded.</p>
+      <div class="pf-cta">
+        <a href="#challenges" class="ui-btn pf-primary ui-btn-inline">Start a challenge</a>
+        <a href="#how" class="ui-btn ui-btn-inline">How it works</a>
+      </div>
+    </div>
+    <div class="pf-mock">
+      <div class="pf-mock-top"><b>Account #PE104822</b><span class="pf-badge pf-safe">On track</span></div>
+      <svg viewBox="0 0 300 120" preserveAspectRatio="none"><polyline points="0,90 30,80 60,84 90,60 120,66 150,40 180,48 210,26 240,32 270,14 300,20" fill="none" stroke="currentColor" style="color:var(--primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="pf-mock-row">
+        <div>Equity<b>$107,240</b></div>
+        <div>Target<b>68%</b></div>
+        <div>Drawdown<b>12%</b></div>
+      </div>
+    </div>
+  </section>
+
+  <h2 class="pf-h2">Choose your challenge</h2>
+  <p class="pf-sub">Account sizes from $5,000 to $200,000. One-step, two-step and instant funding.</p>
+  <div class="pf-grid" id="homePlans"><div class="pf-loading">Loading plans...</div></div>
+  <div class="pf-cta" style="margin-top:6px;"><a href="#challenges" class="ui-btn ui-btn-inline">View all challenges</a></div>
+
+  <h2 class="pf-h2">How it works</h2>
+  <div class="pf-steps">
+    <div class="pf-step"><b>Choose a challenge</b><span>Pick an account size and evaluation type that fits your style.</span></div>
+    <div class="pf-step"><b>Trade &amp; follow the rules</b><span>Hit the profit target while staying inside the daily loss and drawdown limits.</span></div>
+    <div class="pf-step"><b>Pass the evaluation</b><span>One or two phases depending on the challenge - your dashboard tracks every rule live.</span></div>
+    <div class="pf-step"><b>Get funded</b><span>Trade a funded account and request a payout once you're in profit.</span></div>
+  </div>
+
+  <div class="pf-notice"><b>Important:</b> PropEdge is a simulated proprietary trading evaluation platform. Account balances are simulated capital, and payouts are performance rewards subject to compliance and program guidelines.</div>
+
+  <footer style="margin-top:36px; padding-top:20px; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; font-size:.82rem;">
+    <div>
+      <span class="pf-logo" style="font-size:1.1rem;">Prop<b>Edge</b></span>
+      <p class="pf-muted pf-small" style="margin-top:4px; max-width:320px;">Institutional-grade proprietary trading evaluation platform and browser trading terminal.</p>
+    </div>
+    <div style="display:flex; flex-wrap:wrap; gap:20px;">
+      <div>
+        <b style="display:block; margin-bottom:6px; text-transform:uppercase; font-size:.72rem; color:var(--muted);">Platform</b>
+        <a href="#about" class="pf-txt-link" style="text-align:left; margin:2px 0;">About PropEdge</a>
+        <a href="#challenges" class="pf-txt-link" style="text-align:left; margin:2px 0;">Challenge Plans</a>
+        <a href="#pricing" class="pf-txt-link" style="text-align:left; margin:2px 0;">Pricing Table</a>
+        <a href="#markets" class="pf-txt-link" style="text-align:left; margin:2px 0;">Web Trading Terminal</a>
+        <a href="#news" class="pf-txt-link" style="text-align:left; margin:2px 0;">Market News &amp; AI</a>
+      </div>
+      <div>
+        <b style="display:block; margin-bottom:6px; text-transform:uppercase; font-size:.72rem; color:var(--muted);">Rules &amp; Support</b>
+        <a href="#how" class="pf-txt-link" style="text-align:left; margin:2px 0;">How It Works</a>
+        <a href="#rules" class="pf-txt-link" style="text-align:left; margin:2px 0;">Trading Rules</a>
+        <a href="#faq" class="pf-txt-link" style="text-align:left; margin:2px 0;">FAQ</a>
+        <a href="#contact" class="pf-txt-link" style="text-align:left; margin:2px 0;">Contact Desk</a>
+      </div>
+      <div>
+        <b style="display:block; margin-bottom:6px; text-transform:uppercase; font-size:.72rem; color:var(--muted);">Compliance</b>
+        <a href="#terms" class="pf-txt-link" style="text-align:left; margin:2px 0;">Terms &amp; Conditions</a>
+        <a href="#privacy" class="pf-txt-link" style="text-align:left; margin:2px 0;">Privacy Policy</a>
+        <a href="#refund" class="pf-txt-link" style="text-align:left; margin:2px 0;">Refund Policy</a>
+        <a href="#risk-disclosure" class="pf-txt-link" style="text-align:left; margin:2px 0;">Risk Disclosure</a>
+        <a href="#kyc-policy" class="pf-txt-link" style="text-align:left; margin:2px 0;">KYC &amp; AML Policy</a>
+      </div>
+    </div>
+  </footer>
+
+</div></div>
+</div>
+
+<!-- ============================================================ CHALLENGES -->
+<div data-role="page" id="challenges" class="pf-page" data-pf-kind="public" data-pf-title="Challenges">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-pagehead"><div><h1 class="pf-h1">Challenge plans</h1><p class="pf-sub">Every plan shows the exact rules before you buy. Prices and rules below are mock values for this project.</p></div></div>
+
+  <div class="pf-filter">
+    <div class="ui-controlgroup ui-controlgroup-horizontal" data-role="controlgroup" data-type="horizontal" data-mini="true" id="typeFilter">
+      <a href="#" class="ui-btn ui-btn-active" data-val="all">All</a>
+      <a href="#" class="ui-btn" data-val="1-step">1-Step</a>
+      <a href="#" class="ui-btn" data-val="2-step">2-Step</a>
+      <a href="#" class="ui-btn" data-val="instant">Instant</a>
+    </div>
+  </div>
+
+  <div class="pf-grid pf-plans" id="planGrid"><div class="pf-loading">Loading plans...</div></div>
+</div></div>
+</div>
+
+<!-- ============================================================ CHECKOUT -->
+<div data-role="page" id="checkout" class="pf-page" data-pf-kind="public" data-pf-title="Checkout" data-pf-auth="1">
+<div role="main" class="ui-content"><div class="pf-content">
+  <h1 class="pf-h1">Checkout</h1>
+  <div id="checkoutBody">
+  <div class="pf-checkout">
+    <div class="pf-card">
+      <h3>Order summary</h3>
+      <div id="coSummary"></div>
+      <div class="pf-field" style="margin-top:10px;">
+        <label>Coupon code</label>
+        <div class="pf-row">
+          <input type="text" id="coCoupon" class="pf-grow" placeholder="e.g. WELCOME10">
+          <a href="#" class="ui-btn ui-btn-inline" id="coApply">Apply</a>
+        </div>
+        <div class="pf-msg" id="coCouponMsg"></div>
+      </div>
+      <div class="pf-sum"><span>Challenge fee</span><b id="coFee">$0.00</b></div>
+      <div class="pf-sum"><span>Discount</span><b id="coDisc">-$0.00</b></div>
+      <div class="pf-sum total"><span>Total</span><b id="coTotal">$0.00</b></div>
+    </div>
+    <div class="pf-card">
+      <h3>Payment method</h3>
+      <div class="ui-controlgroup ui-controlgroup-horizontal" data-role="controlgroup" data-type="horizontal" data-mini="true" id="coGateway">
+        <a href="#" class="ui-btn ui-btn-active" data-val="card">Card</a>
+        <a href="#" class="ui-btn" data-val="upi">UPI</a>
+        <a href="#" class="ui-btn" data-val="paypal">PayPal</a>
+        <a href="#" class="ui-btn" data-val="usdt">USDT</a>
+      </div>
+      <div class="gw on" id="gw-card">
+        <div class="pf-two">
+          <div class="pf-field"><label>Card number</label><input type="text" id="coCardNum" inputmode="numeric" maxlength="19" placeholder="4242 4242 4242 4242"></div>
+          <div class="pf-field"><label>Expiry</label><input type="text" id="coCardExp" maxlength="5" placeholder="MM/YY"></div>
+        </div>
+        <div class="pf-hint">Simulated gateway - no real card is charged. Use 0002 as the last 4 digits to test a decline.</div>
+      </div>
+      <div class="gw" id="gw-upi"><div class="pf-field"><label>UPI ID</label><input type="text" id="coUpi" placeholder="yourname@bank"></div></div>
+      <div class="gw" id="gw-paypal"><div class="pf-field"><label>PayPal email</label><input type="email" id="coPaypal" placeholder="you@example.com"></div></div>
+      <div class="gw" id="gw-usdt"><div class="pf-field"><label>Paying wallet address</label><input type="text" id="coUsdt" placeholder="0x... or T..."></div></div>
+      <div class="pf-field pf-check"><input type="checkbox" id="coTerms"><label for="coTerms">I accept the Terms &amp; Risk Disclosure</label></div>
+      <div class="pf-msg pf-err" id="coMsg"></div>
+      <a href="#" class="ui-btn pf-primary ui-btn-inline" id="coPay">Pay &amp; start challenge</a>
+    </div>
+  </div>
+  </div>
+  <div class="pf-empty pf-hidden" id="coEmpty"><h3>No challenge selected</h3><p>Pick a plan from the Challenges page first.</p><a href="#challenges" class="ui-btn ui-btn-inline pf-primary">Choose a challenge</a></div>
+</div></div>
+</div>
+
+<!-- ============================================================ HOW IT WORKS -->
+<div data-role="page" id="how" class="pf-page" data-pf-kind="public" data-pf-title="How it works">
+<div role="main" class="ui-content"><div class="pf-content">
+  <h1 class="pf-h1">How it works</h1>
+  <p class="pf-sub">A funded trading challenge is an evaluation: pay a fee, trade a simulated account under fixed rules, and become eligible for a funded account and profit share if you pass.</p>
+  <div class="pf-steps">
+    <div class="pf-step"><b>Choose challenge</b><span>Pick an account size ($5K-$200K) and a 1-step, 2-step or instant funding plan.</span></div>
+    <div class="pf-step"><b>Trade &amp; follow rules</b><span>Stay under the daily loss and max drawdown limits shown on every plan.</span></div>
+    <div class="pf-step"><b>Pass evaluation</b><span>Reach the profit target while meeting the minimum trading days.</span></div>
+    <div class="pf-step"><b>Receive funded account</b><span>Your account is marked funded and its balance resets to the full size.</span></div>
+    <div class="pf-step"><b>Earn profit share</b><span>Request a payout any time you're in profit - keep your plan's profit split.</span></div>
+  </div>
+  <h2 class="pf-h2">Challenge types</h2>
+  <div class="pf-grid">
+    <div class="pf-card"><h3>1-Step Challenge</h3><p class="pf-muted">Registration &rarr; Challenge &rarr; Pass &rarr; Funded Account. One evaluation phase, tighter limits.</p></div>
+    <div class="pf-card"><h3>2-Step Challenge</h3><p class="pf-muted">Registration &rarr; Phase 1 &rarr; Phase 2 &rarr; Funded Account. Two phases, more relaxed daily loss.</p></div>
+    <div class="pf-card"><h3>Instant Funding</h3><p class="pf-muted">Purchase &rarr; Funded Account &rarr; Trade &rarr; Payout. No evaluation phase, higher fee.</p></div>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ TRADING RULES -->
+<div data-role="page" id="rules" class="pf-page" data-pf-kind="public" data-pf-title="Trading rules">
+<div role="main" class="ui-content"><div class="pf-content">
+  <h1 class="pf-h1">Trading rules</h1>
+  <p class="pf-sub">The exact limits for your account are shown on your dashboard. These are the general rules that apply to every plan.</p>
+
+  <div data-role="collapsible-set" data-theme="a" data-content-theme="a">
+    <div data-role="collapsible" data-collapsed="false">
+      <h3>Risk rules</h3>
+      <table class="pf-rules">
+        <tr><td>Maximum daily loss</td><td>Set per plan (4-10% of account size), measured from the start of the trading day (00:00 UTC)</td></tr>
+        <tr><td>Maximum overall drawdown</td><td>Static, set per plan (6-12% of account size), measured from the initial balance</td></tr>
+        <tr><td>Stop-out</td><td>Reaching either limit fails the account immediately and closes all open trades</td></tr>
+        <tr><td>Daily reset time</td><td>00:00 UTC</td></tr>
+      </table>
+    </div>
+    <div data-role="collapsible">
+      <h3>Trading rules</h3>
+      <ul>
+        <li>Minimum trading days apply on 2-step plans before the profit target can be paid out</li>
+        <li>Overnight and weekend holding is allowed on every plan</li>
+        <li>News trading is allowed - no restriction around high-impact releases</li>
+        <li>Scalping, hedging and EA / bot usage are allowed within the platform</li>
+        <li>Copy trading and account sharing across multiple challenges are not allowed</li>
+        <li>One trading account may be logged in from one device at a time</li>
+      </ul>
+    </div>
+    <div data-role="collapsible">
+      <h3>Instruments &amp; platform</h3>
+      <p>Forex majors, Gold (XAU/USD), Silver (XAG/USD), Bitcoin and Ethereum are available to trade on every account. Prices are streamed live to your dashboard.</p>
+      <p>This build uses PropEdge's own web trading dashboard. There is no MT4/MT5 login for this project.</p>
+    </div>npm init -y
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ FAQ -->
+<div data-role="page" id="faq" class="pf-page" data-pf-kind="public" data-pf-title="FAQ">
+<div role="main" class="ui-content"><div class="pf-content">
+  <h1 class="pf-h1">Frequently asked questions</h1>
+  <div data-role="collapsible-set" data-theme="a" data-content-theme="a">
+    <div data-role="collapsible" data-collapsed="false"><h3>What happens if I fail a challenge?</h3><p>Your account is marked failed and stops trading. You can buy a new challenge at any time from the Challenges page.</p></div>
+    <div data-role="collapsible"><h3>How long do I have to pass?</h3><p>There is no hard time limit in this build - trade at your own pace, as long as you stay inside the daily loss and drawdown limits.</p></div>
+    <div data-role="collapsible"><h3>Can I run multiple accounts?</h3><p>Yes - buy as many challenges as you like; each gets its own account, balance and rules on your dashboard.</p></div>
+    <div data-role="collapsible"><h3>What payment methods are supported?</h3><p>Card, UPI, PayPal and USDT in this demo checkout. No real charges are made.</p></div>
+    <div data-role="collapsible"><h3>How do refunds work?</h3><p>This is a coursework demo - payments are simulated and no real refund flow is implemented.</p></div>
+    <div data-role="collapsible"><h3>When am I eligible for a payout?</h3><p>Once an account is funded and shows a profit, open the Payouts page on your dashboard and request one - you receive your plan's profit split.</p></div>
+    <div data-role="collapsible"><h3>How are payouts processed?</h3><p>Requests move through Pending &rarr; Processing/Under review &rarr; Paid (or Rejected) - an admin updates the status from the admin panel.</p></div>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ LOGIN -->
+<div data-role="page" id="login" class="pf-page" data-pf-kind="public" data-pf-title="Log in">
+<div role="main" class="ui-content"><div class="pf-content pf-auth">
+  <h1 class="pf-h1">Welcome back</h1>
+  <p class="pf-sub">Log in to your trading dashboard.</p>
+  <form id="loginForm">
+    <div class="pf-field"><label>Email</label><input type="email" id="liEmail" required></div>
+    <div class="pf-field"><label>Password</label><input type="password" id="liPass" required></div>
+    <div class="pf-field pf-check"><input type="checkbox" id="liRemember" checked><label for="liRemember">Remember me</label></div>
+    <div class="pf-msg pf-err" id="liMsg"></div>
+    <button type="submit" class="ui-btn pf-primary ui-btn-inline">Log in</button>
+  </form>
+  <p class="pf-txt-link"><a href="#register">Don't have an account? Create one</a></p>
+  <div class="pf-demo">
+    <b>Demo logins</b><br>
+    Trader: demo@propfirm.local / Demo@123<br>
+    Admin: admin@propfirm.local / Admin@123
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ REGISTER -->
+<div data-role="page" id="register" class="pf-page" data-pf-kind="public" data-pf-title="Create account">
+<div role="main" class="ui-content"><div class="pf-content pf-auth">
+  <h1 class="pf-h1">Create your account</h1>
+  <p class="pf-sub">Takes less than a minute.</p>
+  <form id="regForm">
+    <div class="pf-field"><label>Full name</label><input type="text" id="reName" required></div>
+    <div class="pf-field"><label>Email</label><input type="email" id="reEmail" required></div>
+    <div class="pf-field"><label>Phone</label><input type="tel" id="rePhone" placeholder="+91 90000 00000"></div>
+    <div class="pf-field"><label>Country</label>
+      <select id="reCountry"><option value="India">India</option><option value="United States">United States</option><option value="United Kingdom">United Kingdom</option><option value="United Arab Emirates">United Arab Emirates</option><option value="Singapore">Singapore</option><option value="Other">Other</option></select>
+    </div>
+    <div class="pf-field"><label>Password</label><input type="password" id="rePass" required></div>
+    <div class="pf-field"><label>Confirm password</label><input type="password" id="reConfirm" required></div>
+    <div class="pf-field pf-check"><input type="checkbox" id="reTerms"><label for="reTerms">I accept the Terms &amp; Risk Disclosure</label></div>
+    <div class="pf-msg pf-err" id="reMsg"></div>
+    <button type="submit" class="ui-btn pf-primary ui-btn-inline">Create account</button>
+  </form>
+  <p class="pf-txt-link"><a href="#login">Already have an account? Log in</a></p>
+</div></div>
+</div>
+
+<!-- ============================================================ DASHBOARD (overview) -->
+<div data-role="page" id="dashboard" class="pf-page" data-pf-kind="dashboard" data-pf-title="Dashboard" data-pf-auth="1">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-ticker" id="dashTicker"></div>
+  <div class="pf-noacct pf-hidden" id="dashNoAcct"></div>
+  <div class="pf-needs-acct">
+    <div class="pf-acctbar pf-row"><select class="pf-acct-select pf-grow"></select></div>
+    <div class="pf-grid pf-stats" id="dashStats"></div>
+    <div class="pf-grid" style="grid-template-columns:2fr 1fr;">
+      <div class="pf-card"><h3>Challenge progress</h3><div id="dashMeters"></div></div>
+      <div class="pf-card"><h3>Account</h3><div class="pf-kv" id="dashInfo"></div>
+        <div class="pf-actions"><a href="#trade" class="ui-btn pf-primary ui-btn-inline">Trade now</a></div>
+      </div>
+    </div>
+    <h2 class="pf-h2">Recent trades</h2>
+    <div class="pf-tablewrap"><table class="pf-table"><thead><tr><th>Symbol</th><th>Dir</th><th>Lot</th><th>Entry</th><th class="r">P/L</th><th>Status</th></tr></thead><tbody id="dashTrades"></tbody></table></div>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ MY ACCOUNTS -->
+<div data-role="page" id="accounts" class="pf-page" data-pf-kind="dashboard" data-pf-title="My accounts" data-pf-auth="1">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-pagehead"><h1 class="pf-h1">My accounts</h1><a href="#challenges" class="ui-btn pf-primary ui-btn-inline">Buy a challenge</a></div>
+  <div id="acctList"><div class="pf-loading">Loading...</div></div>
+</div></div>
+</div>
+
+<!-- ============================================================ TRADE (open trades) -->
+<div data-role="page" id="trade" class="pf-page" data-pf-kind="dashboard" data-pf-title="Open trades" data-pf-auth="1">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-noacct pf-hidden" id="tradeNoAcct"></div>
+  <div class="pf-needs-acct">
+    <div class="pf-acctbar pf-row"><select class="pf-acct-select pf-grow"></select></div>
+    <div class="pf-ticker" id="tradeTicker"></div>
+
+    <div class="pf-card">
+      <h3>New order</h3>
+      <div class="pf-two">
+        <div class="pf-field"><label>Symbol</label>
+          <select id="trSymbol"><option value="EURUSD">EUR/USD</option><option value="GBPUSD">GBP/USD</option><option value="AUDUSD">AUD/USD</option><option value="XAUUSD">Gold (XAU/USD)</option><option value="XAGUSD">Silver (XAG/USD)</option><option value="BTCUSD">Bitcoin (BTC/USD)</option><option value="ETHUSD">Ethereum (ETH/USD)</option></select>
+        </div>
+        <div class="pf-field"><label>Lot size</label><input type="number" id="trVolume" step="0.01" min="0.01" value="0.10"></div>
+      </div>
+      <div class="pf-two">
+        <div class="pf-field"><label>Stop loss (optional)</label><input type="number" id="trSl" step="any" placeholder="0.00"></div>
+        <div class="pf-field"><label>Take profit (optional)</label><input type="number" id="trTp" step="any" placeholder="0.00"></div>
+      </div>
+      <div class="pf-est" id="trEst"></div>
+      <div class="pf-msg pf-err" id="trMsg"></div>
+      <div class="pf-actions pf-buysell">
+        <a href="#" class="ui-btn pf-buy-btn ui-btn-inline" id="trBuy">Buy</a>
+        <a href="#" class="ui-btn pf-sell ui-btn-inline" id="trSell">Sell</a>
+      </div>
+    </div>
+
+    <div class="pf-pagehead"><h2 class="pf-h2" style="margin:0;">Open positions</h2><a href="#" class="ui-btn ui-mini pf-danger ui-btn-inline" id="trCloseAll">Close all</a></div>
+    <div class="pf-tablewrap"><table class="pf-table"><thead><tr><th>Symbol</th><th>Dir</th><th>Lot</th><th>Entry</th><th>Current</th><th>SL/TP</th><th class="r">P/L</th><th></th></tr></thead><tbody id="trOpen"></tbody></table></div>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ TRADE HISTORY -->
+<div data-role="page" id="history" class="pf-page" data-pf-kind="dashboard" data-pf-title="Trade history" data-pf-auth="1">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-noacct pf-hidden" id="histNoAcct"></div>
+  <div class="pf-needs-acct">
+    <div class="pf-acctbar pf-row"><select class="pf-acct-select pf-grow"></select></div>
+    <div class="pf-grid pf-stats" id="histStats"></div>
+    <div class="pf-pagehead"><h2 class="pf-h2" style="margin:0;">Closed trades</h2>
+      <div class="pf-actions"><a href="#" class="ui-btn ui-mini ui-btn-inline" id="histCsv">Export CSV</a><a href="#" class="ui-btn ui-mini ui-btn-inline" id="histPdf">Export PDF</a></div>
+    </div>
+    <div class="pf-tablewrap"><table class="pf-table"><thead><tr><th>Ticket</th><th>Date</th><th>Symbol</th><th>Dir</th><th>Lot</th><th>Entry</th><th>Exit</th><th class="r">P/L</th><th>Duration</th></tr></thead><tbody id="histBody"></tbody></table></div>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ JOURNAL -->
+<div data-role="page" id="journal" class="pf-page" data-pf-kind="dashboard" data-pf-title="Journal" data-pf-auth="1">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-pagehead"><div><h1 class="pf-h1">Trading journal</h1><p class="pf-sub">Reflect on your discipline, mistakes and wins.</p></div>
+    <a href="#" class="ui-btn pf-primary ui-btn-inline" id="jrNew">New entry</a></div>
+  <div class="pf-search"><input type="text" id="jrSearch" placeholder="Search title or notes..."></div>
+  <div id="jrList"><div class="pf-loading">Loading...</div></div>
+</div></div>
+
+<div data-role="popup" id="jrPopup" data-theme="a" class="pf-popup" data-overlay-theme="b" data-transition="pop">
+  <h3 id="jrPopupTitle">New journal entry</h3>
+  <form id="jrForm">
+    <input type="hidden" id="jrId">
+    <div class="pf-field"><label>Title</label><input type="text" id="jrTitle" required></div>
+    <div class="pf-field"><label>Tag</label><select id="jrTag"><option>Disciplined</option><option>Emotional</option><option>Mistake</option><option>Lesson</option><option>Neutral</option></select></div>
+    <div class="pf-field"><label>Link to account (optional)</label><select id="jrAccount"><option value="">None</option></select></div>
+    <div class="pf-field"><label>Notes</label><textarea id="jrNotes" rows="5" required></textarea></div>
+    <div class="pf-field"><label>Screenshot (optional)</label><input type="file" id="jrShot" accept="image/png,image/jpeg,image/webp"><div id="jrShotPrev"></div></div>
+    <div class="pf-msg pf-err" id="jrMsg"></div>
+    <div class="pf-actions"><button type="submit" class="ui-btn pf-primary ui-btn-inline">Save entry</button><a href="#" class="ui-btn ui-btn-inline" data-rel="back">Cancel</a></div>
+  </form>
+</div>
+</div>
+
+<!-- ============================================================ ANALYTICS -->
+<div data-role="page" id="analytics" class="pf-page" data-pf-kind="dashboard" data-pf-title="Analytics" data-pf-auth="1">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-noacct pf-hidden" id="anNoAcct"></div>
+  <div class="pf-needs-acct">
+    <div class="pf-acctbar pf-row"><select class="pf-acct-select pf-grow"></select></div>
+    <div class="pf-grid pf-stats" id="anStats"></div>
+    <div class="pf-grid">
+      <div class="pf-card"><h3>Equity curve</h3><div class="pf-chart"><canvas id="anCurve"></canvas></div></div>
+      <div class="pf-card"><h3>Win / loss</h3><div class="pf-chart small"><canvas id="anPie"></canvas></div></div>
+      <div class="pf-card" style="grid-column:1/-1;"><h3>P/L by instrument</h3><div class="pf-chart small"><canvas id="anBySym"></canvas></div></div>
+    </div>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ CALENDAR -->
+<div data-role="page" id="calendar" class="pf-page" data-pf-kind="dashboard" data-pf-title="Calendar" data-pf-auth="1">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-noacct pf-hidden" id="calNoAcct"></div>
+  <div class="pf-needs-acct">
+    <div class="pf-acctbar pf-row"><select class="pf-acct-select pf-grow"></select></div>
+    <div class="pf-cal-nav"><a href="#" class="ui-btn ui-mini ui-btn-inline" id="calPrev">&larr; Prev</a><b id="calLabel"></b><a href="#" class="ui-btn ui-mini ui-btn-inline" id="calNext">Next &rarr;</a></div>
+    <div class="pf-cal" id="calGrid"></div>
+    <div class="pf-legend"><span><i style="background:var(--profit-soft)"></i>Profitable day</span><span><i style="background:var(--loss-soft)"></i>Losing day</span><span><i style="background:var(--primary)"></i>Journal entry</span></div>
+    <h2 class="pf-h2">Selected day</h2>
+    <div id="calDay"><p class="pf-muted">Click a day to see its trades and journal entries.</p></div>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ RISK MONITOR -->
+<div data-role="page" id="risk" class="pf-page" data-pf-kind="dashboard" data-pf-title="Risk monitor" data-pf-auth="1">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-noacct pf-hidden" id="riskNoAcct"></div>
+  <div class="pf-needs-acct">
+    <div class="pf-acctbar pf-row"><select class="pf-acct-select pf-grow"></select></div>
+    <div class="pf-card" id="riskStatusCard"></div>
+    <div class="pf-card"><div id="riskMeters"></div></div>
+    <div class="pf-grid pf-stats" id="riskStats"></div>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ LIVE MARKETS -->
+<div data-role="page" id="markets" class="pf-page" data-pf-kind="dashboard" data-pf-title="Live markets" data-pf-auth="1">
+<div role="main" class="ui-content" style="padding:10px;"><div class="pf-content pf-terminal-layout">
+
+  <!-- TERMINAL ACCOUNT BAR (Image 1 layout) -->
+  <div class="mkt-account-strip">
+    <div class="mkt-acc-left">
+      <span class="mkt-acc-title">PropEdge Web Trading Terminal</span>
+      <select class="pf-acct-select mkt-acc-sel" style="max-width:240px;"></select>
+    </div>
+    <div class="mkt-acc-metrics">
+      <div class="mkt-acc-metric">
+        <label>Account Balance</label>
+        <b id="mktTermBalance">$10,000.00</b>
+      </div>
+      <div class="mkt-acc-metric">
+        <label>Equity</label>
+        <b id="mktTermEquity">$10,000.00</b>
+      </div>
+      <div class="mkt-acc-metric">
+        <label>Floating P&amp;L</label>
+        <b id="mktTermFloating" class="pf-pos">+$0.00</b>
+      </div>
+      <div class="mkt-acc-metric">
+        <label>Used Margin</label>
+        <b id="mktTermUsed">$0.00</b>
+      </div>
+      <div class="mkt-acc-metric">
+        <label>Free Margin</label>
+        <b id="mktTermFree">$10,000.00</b>
+      </div>
+      <div class="mkt-acc-metric">
+        <label>Leverage</label>
+        <b id="mktTermLev">1:100</b>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOP BAR: Symbol header, Live Price, 24h stats, Market Status, Source Badge -->
+  <div class="mkt-topbar">
+    <div class="mkt-hero-info">
+      <div class="mkt-sym-title">
+        <h1 id="mktCurName">Bitcoin</h1>
+        <span class="mkt-badge mkt-sym-code" id="mktCurSym">BTCUSD</span>
+        <span class="mkt-badge mkt-cat-badge" id="mktCurCat">Crypto</span>
+        <span class="mkt-badge mkt-status-badge" id="mktCurStatus">24/7 Market Active</span>
+      </div>
+      <div class="mkt-price-block">
+        <span class="mkt-price-val" id="mktPrice">$0.00</span>
+        <span class="mkt-change-badge pf-pos" id="mktChange">+0.00%</span>
+      </div>
+    </div>
+    
+    <div class="mkt-meta-stats">
+      <div class="mkt-stat-box">
+        <span class="mkt-stat-lbl">24h High</span>
+        <span class="mkt-stat-val" id="mktHigh">--</span>
+      </div>
+      <div class="mkt-stat-box">
+        <span class="mkt-stat-lbl">24h Low</span>
+        <span class="mkt-stat-val" id="mktLow">--</span>
+      </div>
+      <div class="mkt-stat-box">
+        <span class="mkt-stat-lbl">Data Feed</span>
+        <span class="mkt-source-badge" id="mktSource">Live Feed</span>
+      </div>
+      <div class="mkt-stat-box mkt-sync-box">
+        <span class="mkt-stat-lbl">Sync</span>
+        <span class="mkt-sync-status"><span class="mkt-pulse"></span> <span id="mktSyncText">Active</span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- WORKSPACE: Market Watch Sidebar + Main Chart Area -->
+  <div class="mkt-terminal-grid">
+    
+    <!-- LEFT SIDEBAR: Market Watch -->
+    <aside class="mkt-sidebar">
+      <div class="mkt-sidebar-header">
+        <h3>Market Watch</h3>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <button type="button" data-role="none" class="mkt-tb-btn" id="mktWatchFavOnly" title="Favorites Only" style="padding:2px 6px;font-size:.75rem;">★</button>
+          <span class="mkt-count-badge" id="mktWatchCount">6 Pairs</span>
+        </div>
+      </div>
+      <div class="mkt-watch-search-wrap">
+        <input type="text" id="mktWatchSearch" class="mkt-watch-search" placeholder="Search symbol or asset..." data-role="none">
+      </div>
+      <div class="mkt-watch-list" id="mktWatchList">
+        <!-- Injected dynamically with all instruments -->
+      </div>
+      <div class="mkt-sidebar-footer">
+        <span class="mkt-stream-indicator"><i class="mkt-dot-green"></i> Stream Active</span>
+      </div>
+    </aside>
+
+    <!-- CENTER / RIGHT: Main Chart Terminal -->
+    <main class="mkt-chart-panel">
+      
+      <!-- TOOLBAR: Timeframes + Chart Type + Indicators + Drawing Tools + Compare + Customize -->
+      <div class="mkt-toolbar">
+        <!-- Timeframes -->
+        <div class="mkt-tf-group" id="mktTfGroup">
+          <button type="button" data-role="none" class="mkt-tb-btn" data-tf="M1">1m</button>
+          <button type="button" data-role="none" class="mkt-tb-btn" data-tf="M5">5m</button>
+          <button type="button" data-role="none" class="mkt-tb-btn active" data-tf="M15">15m</button>
+          <button type="button" data-role="none" class="mkt-tb-btn" data-tf="M30">30m</button>
+          <button type="button" data-role="none" class="mkt-tb-btn" data-tf="H1">1H</button>
+          <button type="button" data-role="none" class="mkt-tb-btn" data-tf="H4">4H</button>
+          <button type="button" data-role="none" class="mkt-tb-btn" data-tf="D1">1D</button>
+          <select id="mktTfMore" class="mkt-tb-select" data-role="none" title="More Timeframes">
+            <option value="">More TF</option>
+            <option value="S1">1s</option>
+            <option value="S5">5s</option>
+            <option value="S15">15s</option>
+            <option value="S30">30s</option>
+            <option value="M3">3m</option>
+            <option value="M45">45m</option>
+            <option value="H2">2H</option>
+            <option value="H3">3H</option>
+            <option value="W1">1W</option>
+            <option value="MN1">1M</option>
+          </select>
+        </div>
+
+        <div class="mkt-divider"></div>
+
+        <!-- Chart Type -->
+        <select id="mktChartType" class="mkt-tb-select" data-role="none" title="Chart Type">
+          <option value="candlestick">Candles</option>
+          <option value="hollow">Hollow Candles</option>
+          <option value="heikin_ashi">Heikin Ashi</option>
+          <option value="bar">Bars (OHLC)</option>
+          <option value="line">Line</option>
+          <option value="area">Area</option>
+          <option value="baseline">Baseline</option>
+        </select>
+
+        <!-- Compare Symbol -->
+        <select id="mktCompareSel" class="mkt-tb-select" data-role="none" title="Compare Symbol (% Overlay)">
+          <option value="">Compare...</option>
+          <option value="BTCUSD">vs BTCUSD</option>
+          <option value="ETHUSD">vs ETHUSD</option>
+          <option value="XAUUSD">vs XAUUSD</option>
+          <option value="XAGUSD">vs XAGUSD</option>
+          <option value="EURUSD">vs EURUSD</option>
+          <option value="GBPUSD">vs GBPUSD</option>
+        </select>
+
+        <div class="mkt-divider"></div>
+
+        <!-- Indicators Toggle Menu Button -->
+        <div class="mkt-dropdown">
+          <button type="button" data-role="none" class="mkt-tb-btn mkt-btn-dropdown" id="btnIndicatorMenu">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            Indicators <span class="mkt-ind-count" id="mktIndCount">3</span>
+          </button>
+          <div class="mkt-dropdown-menu" id="mktIndMenu">
+            <div class="mkt-menu-header">Overlay Indicators</div>
+            <label class="mkt-menu-item"><input type="checkbox" id="indVol" checked> Volume (Histogram)</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indSma20" checked> SMA (20) Gold</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indSma50"> SMA (50) Blue</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indSma200"> SMA (200) Purple</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indEma9" checked> EMA (9) Cyan</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indEma21"> EMA (21) Orange</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indEma50"> EMA (50) Pink</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indVwap"> VWAP (Session)</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indBoll"> Bollinger Bands (20, 2)</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indIchimoku"> Ichimoku Cloud</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indSupertrend"> Supertrend (10, 3)</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indVolProfile"> Volume Profile (VPVR)</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indMktStruct"> Market Structure (BOS/FVG)</label>
+            <div class="mkt-menu-divider"></div>
+            <div class="mkt-menu-header">Separate Sub-Panels</div>
+            <label class="mkt-menu-item"><input type="checkbox" id="indRsi" checked> RSI (14)</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indMacd" checked> MACD (12, 26, 9)</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indAtr"> ATR (14)</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indStoch"> Stochastic (14, 3, 3)</label>
+            <label class="mkt-menu-item"><input type="checkbox" id="indAdx"> ADX (14)</label>
+          </div>
+        </div>
+
+        <div class="mkt-divider"></div>
+
+        <!-- Drawing Tools -->
+        <div class="mkt-draw-group" id="mktDrawGroup">
+          <button type="button" data-role="none" class="mkt-tb-btn active" data-tool="cursor" title="Crosshair / Navigation">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2v20M2 12h20"/></svg>
+          </button>
+          <button type="button" data-role="none" class="mkt-tb-btn" data-tool="trendline" title="Trendline">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="20" x2="20" y2="4"/><circle cx="4" cy="20" r="2"/><circle cx="20" cy="4" r="2"/></svg>
+          </button>
+          <button type="button" data-role="none" class="mkt-tb-btn" data-tool="hline" title="Horizontal Price Line">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="8" x2="2" y2="16"/><line x1="22" y1="8" x2="22" y2="16"/></svg>
+          </button>
+          <button type="button" data-role="none" class="mkt-tb-btn" data-tool="vline" title="Vertical Time Line">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="2" x2="12" y2="22"/><line x1="8" y1="2" x2="16" y2="2"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
+          </button>
+          <button type="button" data-role="none" class="mkt-tb-btn" data-tool="rect" title="Rectangle Zone">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/></svg>
+          </button>
+          <button type="button" data-role="none" class="mkt-tb-btn" data-tool="price" title="Price Level Marker">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          </button>
+          <select id="mktDrawMore" class="mkt-tb-select" data-role="none" title="20+ Pro Drawing Tools">
+            <option value="">+ Tools</option>
+            <option value="ray">Ray</option>
+            <option value="extline">Extended Line</option>
+            <option value="channel">Parallel Channel</option>
+            <option value="fib_ret">Fib Retracement</option>
+            <option value="fib_ext">Fib Extension</option>
+            <option value="sr_zone">Support/Resistance Zone</option>
+            <option value="circle">Circle</option>
+            <option value="triangle">Triangle</option>
+            <option value="arrow">Arrow</option>
+            <option value="brush">Brush (Freehand)</option>
+            <option value="long_pos">Long Position (R:R)</option>
+            <option value="short_pos">Short Position (R:R)</option>
+            <option value="measure">Measure (Δ Price / % / Bars)</option>
+          </select>
+          <button type="button" data-role="none" class="mkt-tb-btn" id="btnLockDrawings" title="Lock/Unlock Drawings">🔓</button>
+          <button type="button" data-role="none" class="mkt-tb-btn" id="btnHideDrawings" title="Hide/Show Drawings">👁</button>
+          <button type="button" data-role="none" class="mkt-tb-btn" id="btnDupDrawing" title="Duplicate Last Drawing">⧉</button>
+          <button type="button" data-role="none" class="mkt-tb-btn mkt-btn-del" id="btnDelDrawing" title="Delete Last Drawing">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/></svg>
+          </button>
+          <button type="button" data-role="none" class="mkt-tb-btn mkt-btn-clear" id="btnClearDrawings" title="Clear All Drawings">
+            Clear
+          </button>
+        </div>
+
+        <div class="mkt-toolbar-right">
+          <div class="mkt-dropdown">
+            <button type="button" data-role="none" class="mkt-tb-btn" id="btnAlertsMenu" title="Price Alerts">🔔 Alerts</button>
+            <div class="mkt-dropdown-menu mkt-dropdown-right" id="mktAlertsMenu" style="width:260px;">
+              <div class="mkt-menu-header">Price Alerts</div>
+              <div style="display:flex;gap:4px;padding:4px 6px;">
+                <select id="alertCond" data-role="none" class="mkt-tb-select" style="width:74px;">
+                  <option value="above">Above</option>
+                  <option value="below">Below</option>
+                </select>
+                <input type="number" id="alertPrice" step="any" placeholder="Price" data-role="none" class="mkt-watch-search" style="flex:1;">
+                <button type="button" data-role="none" id="btnAddAlert" class="mkt-tb-btn active" style="padding:4px 8px;">+</button>
+              </div>
+              <div id="mktAlertsList" style="max-height:160px;overflow-y:auto;padding:4px 6px;font-size:.74rem;"></div>
+            </div>
+          </div>
+          <div class="mkt-dropdown">
+            <button type="button" data-role="none" class="mkt-tb-btn" id="btnTemplatesMenu" title="Chart Templates">📑 Templates</button>
+            <div class="mkt-dropdown-menu mkt-dropdown-right" id="mktTemplatesMenu" style="width:240px;">
+              <div class="mkt-menu-header">Chart Templates</div>
+              <div style="display:flex;gap:4px;padding:4px 6px;">
+                <input type="text" id="tplName" placeholder="Template name" data-role="none" class="mkt-watch-search" style="flex:1;">
+                <button type="button" data-role="none" id="btnSaveTemplate" class="mkt-tb-btn active" style="padding:4px 8px;">Save</button>
+              </div>
+              <div id="mktTemplatesList" style="max-height:150px;overflow-y:auto;padding:4px 6px;font-size:.75rem;"></div>
+            </div>
+          </div>
+          <button type="button" data-role="none" class="mkt-tb-btn" id="btnReplayToggle" title="Bar Replay">▶ Replay</button>
+          <button type="button" data-role="none" class="mkt-tb-btn" id="btnMultiChart" title="Toggle Split Multi-Chart">⊞ 2x</button>
+          <button type="button" data-role="none" class="mkt-tb-btn" id="btnExportCsv" title="Export OHLCV CSV">CSV</button>
+          <button type="button" data-role="none" class="mkt-tb-btn" id="btnExportPng" title="Chart Screenshot PNG">PNG</button>
+          <button type="button" data-role="none" class="mkt-tb-btn active" id="btnAutoScale" title="Toggle Auto Scale">Auto</button>
+          <button type="button" data-role="none" class="mkt-tb-btn" id="btnResetChart" title="Reset Chart View">Reset</button>
+          <button type="button" data-role="none" class="mkt-tb-btn" id="btnFitChart" title="Fit Entire Chart">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><polyline points="21 14 21 21 14 21"/><polyline points="3 10 3 3 10 3"/></svg>
+          </button>
+          <div class="mkt-dropdown">
+            <button type="button" data-role="none" class="mkt-tb-btn" id="btnChartTheme" title="Chart Appearance">⚙</button>
+            <div class="mkt-dropdown-menu mkt-dropdown-right" id="mktThemeMenu">
+              <div class="mkt-menu-header">Chart Appearance</div>
+              <label class="mkt-menu-item">
+                Theme
+                <select id="cfgChartTheme" data-role="none" style="margin-left:auto;">
+                  <option value="auto">Auto (App)</option>
+                  <option value="midnight">Midnight</option>
+                  <option value="obsidian">Obsidian</option>
+                  <option value="light">Light Classic</option>
+                </select>
+              </label>
+              <label class="mkt-menu-item"><input type="checkbox" id="cfgShowGrid" checked> Show Grid Lines</label>
+              <label class="mkt-menu-item">Bull Color <input type="color" id="cfgUpColor" value="#00d084" data-role="none" style="margin-left:auto;"></label>
+              <label class="mkt-menu-item">Bear Color <input type="color" id="cfgDownColor" value="#ef4444" data-role="none" style="margin-left:auto;"></label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAR REPLAY CONTROLS -->
+      <div class="mkt-replay-bar hidden" id="mktReplayBar">
+        <span style="font-size:.75rem;font-weight:800;color:var(--primary);">BAR REPLAY</span>
+        <button type="button" data-role="none" class="mkt-tb-btn" id="btnReplayPlay">Play</button>
+        <button type="button" data-role="none" class="mkt-tb-btn" id="btnReplayStep">Step +1</button>
+        <select id="replaySpeed" class="mkt-tb-select" data-role="none">
+          <option value="800">1x</option>
+          <option value="400">2x</option>
+          <option value="150">5x</option>
+        </select>
+        <span id="replayProgress" style="font-size:.75rem;color:var(--muted);">-- / --</span>
+        <button type="button" data-role="none" class="mkt-tb-btn" id="btnReplayExit" style="margin-left:auto;">Exit Replay</button>
+      </div>
+
+      <!-- MAIN CHART CONTAINER + DRAWING CANVAS OVERLAY -->
+      <div class="mkt-charts-split" id="mktChartsSplit">
+        <div class="mkt-chart-viewport" id="mktChartViewport">
+          <!-- Lightweight Charts Mount Target -->
+          <div class="mkt-lwc-container" id="mktLwcContainer"></div>
+          <!-- Interactive Drawing Canvas Overlay -->
+          <canvas class="mkt-drawing-canvas" id="mktDrawingCanvas"></canvas>
+          <!-- Floating OHLC Tooltip -->
+          <div class="mkt-ohlc-legend" id="mktOhlcLegend">
+            <span class="mkt-leg-sym" id="legSym">BTCUSD</span>
+            <span>O:<b id="legO">--</b></span>
+            <span>H:<b id="legH">--</b></span>
+            <span>L:<b id="legL">--</b></span>
+            <span>C:<b id="legC">--</b></span>
+            <span>Vol:<b id="legV">--</b></span>
+            <span id="legCmpWrap" style="display:none;color:#a855f7;">Cmp:<b id="legCmp">--</b></span>
+          </div>
+        </div>
+        <!-- SECONDARY SPLIT CHART (1x2 Multi-Chart Layout) -->
+        <div class="mkt-chart-viewport mkt-sec-viewport hidden" id="mktSecViewport">
+          <div class="mkt-sec-header">
+            <select id="mktSecSym" class="mkt-tb-select" data-role="none">
+              <option value="ETHUSD">ETHUSD</option>
+              <option value="XAUUSD">XAUUSD</option>
+              <option value="BTCUSD">BTCUSD</option>
+              <option value="EURUSD">EURUSD</option>
+              <option value="GBPUSD">GBPUSD</option>
+              <option value="XAGUSD">XAGUSD</option>
+            </select>
+            <span id="mktSecPrice" style="font-size:.76rem;font-weight:700;color:var(--text);">--</span>
+          </div>
+          <div class="mkt-lwc-container" id="mktLwcSecondary"></div>
+        </div>
+      </div>
+
+      <!-- SUB-PANEL: RSI (14) -->
+      <div class="mkt-subpanel" id="mktRsiPanel">
+        <div class="mkt-subpanel-header">
+          <span>RSI (14)</span>
+          <span class="mkt-subval" id="rsiVal">--</span>
+          <span class="mkt-subbadge">Overbought: 70 · Oversold: 30</span>
+        </div>
+        <div class="mkt-rsi-container" id="mktRsiContainer"></div>
+      </div>
+
+      <!-- SUB-PANEL: MACD (12, 26, 9) -->
+      <div class="mkt-subpanel" id="mktMacdPanel">
+        <div class="mkt-subpanel-header">
+          <span>MACD (12, 26, 9)</span>
+          <span class="mkt-subval" id="macdVal">--</span>
+          <span class="mkt-subval-signal" id="macdSigVal">--</span>
+          <span class="mkt-subval-hist" id="macdHistVal">--</span>
+        </div>
+        <div class="mkt-macd-container" id="mktMacdContainer"></div>
+      </div>
+
+      <!-- SUB-PANEL: ATR (14) -->
+      <div class="mkt-subpanel hidden" id="mktAtrPanel">
+        <div class="mkt-subpanel-header">
+          <span>ATR (14)</span>
+          <span class="mkt-subval" id="atrVal">--</span>
+          <span class="mkt-subbadge">Average True Range</span>
+        </div>
+        <div class="mkt-atr-container" id="mktAtrContainer"></div>
+      </div>
+
+      <!-- SUB-PANEL: STOCHASTIC (14, 3, 3) -->
+      <div class="mkt-subpanel hidden" id="mktStochPanel">
+        <div class="mkt-subpanel-header">
+          <span>Stochastic (14, 3, 3)</span>
+          <span class="mkt-subval" id="stochKVal">--</span>
+          <span class="mkt-subval-signal" id="stochDVal">--</span>
+        </div>
+        <div class="mkt-atr-container" id="mktStochContainer"></div>
+      </div>
+
+      <!-- SUB-PANEL: ADX (14) -->
+      <div class="mkt-subpanel hidden" id="mktAdxPanel">
+        <div class="mkt-subpanel-header">
+          <span>ADX (14)</span>
+          <span class="mkt-subval" id="adxVal">--</span>
+          <span class="mkt-subbadge">Trend Strength</span>
+        </div>
+        <div class="mkt-atr-container" id="mktAdxContainer"></div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- TRADING ORDER & POSITIONS PANEL (Matching Image 1 Concept) -->
+  <div class="mkt-trade-dock">
+    <div class="mkt-order-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+        <h4 style="margin:0; font-size:.85rem; font-weight:800; text-transform:uppercase;">Order Execution</h4>
+        <select id="mktOrderType" class="mkt-tb-select" data-role="none" style="font-size:.72rem;">
+          <option value="MARKET">Market</option>
+          <option value="LIMIT">Limit</option>
+          <option value="STOP">Stop</option>
+        </select>
+        <span class="mkt-badge mkt-sym-code" id="mktDockSym">BTCUSD</span>
+      </div>
+      <div class="mkt-order-inputs">
+        <div class="mkt-field hidden" id="mktOrderTriggerWrap">
+          <label>Trigger Price</label>
+          <input type="number" id="mktOrderTrigger" step="any" placeholder="0.00">
+        </div>
+        <div class="mkt-field">
+          <label>Volume (Lots)</label>
+          <input type="number" id="mktOrderVol" step="0.01" min="0.01" value="0.10">
+        </div>
+        <div class="mkt-field">
+          <label>Stop Loss</label>
+          <input type="number" id="mktOrderSl" step="any" placeholder="0.00">
+        </div>
+        <div class="mkt-field">
+          <label>Take Profit</label>
+          <input type="number" id="mktOrderTp" step="any" placeholder="0.00">
+        </div>
+      </div>
+      <div class="mkt-order-actions">
+        <button type="button" class="mkt-btn-buy" id="mktBtnBuy">
+          <span class="mkt-act-text">BUY</span>
+          <span class="mkt-act-price" id="mktBuyPrice">--</span>
+        </button>
+        <button type="button" class="mkt-btn-sell" id="mktBtnSell">
+          <span class="mkt-act-text">SELL</span>
+          <span class="mkt-act-price" id="mktSellPrice">--</span>
+        </button>
+      </div>
+      <div class="pf-msg pf-err" id="mktOrderMsg" style="margin-top:4px;"></div>
+    </div>
+
+    <!-- POSITIONS & PENDING ORDERS TABLE -->
+    <div class="mkt-positions-wrap">
+      <div class="mkt-pos-header">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <button type="button" class="mkt-tb-btn active" id="tabOpenPos">Open Positions (<span id="mktPosCount">0</span>)</button>
+          <button type="button" class="mkt-tb-btn" id="tabPendOrd">Pending Orders (<span id="mktPendCount">0</span>)</button>
+        </div>
+      </div>
+      <div class="pf-tablewrap" id="mktOpenPosWrap">
+        <table class="pf-table">
+          <thead>
+            <tr>
+              <th>Instrument</th>
+              <th>Side</th>
+              <th>Volume</th>
+              <th>Entry</th>
+              <th>Current</th>
+              <th>P&amp;L</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="mktPositionsBody">
+            <tr><td colspan="7"><div class="pf-empty" style="padding:16px;">No open positions for this account</div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pf-tablewrap hidden" id="mktPendOrdWrap">
+        <table class="pf-table">
+          <thead>
+            <tr>
+              <th>Instrument</th>
+              <th>Type</th>
+              <th>Volume</th>
+              <th>Trigger</th>
+              <th>SL / TP</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="mktPendingBody">
+            <tr><td colspan="7"><div class="pf-empty" style="padding:16px;">No pending orders</div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</div></div>
+</div>
+
+<!-- ============================================================ PAYOUTS -->
+<div data-role="page" id="payouts" class="pf-page" data-pf-kind="dashboard" data-pf-title="Payouts" data-pf-auth="1">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-noacct pf-hidden" id="poNoAcct"></div>
+  <div class="pf-needs-acct">
+    <div class="pf-acctbar pf-row"><select class="pf-acct-select pf-grow"></select></div>
+    <div class="pf-card" id="poEligible"></div>
+    <h2 class="pf-h2">Payout history</h2>
+    <div class="pf-tablewrap"><table class="pf-table"><thead><tr><th>Date</th><th>Account</th><th class="r">Amount</th><th>Method</th><th>Status</th><th></th></tr></thead><tbody id="poHistory"></tbody></table></div>
+  </div>
+</div></div>
+
+<div data-role="popup" id="poPopup" data-theme="a" class="pf-popup" data-overlay-theme="b" data-transition="pop">
+  <h3>Request payout</h3>
+  <form id="poForm">
+    <p class="pf-est" id="poAmount"></p>
+    <div class="pf-field"><label>Amount (USD)</label><input type="number" id="poAmountInput" step="0.01" min="10"></div>
+    <div class="pf-field"><label>Payout method</label><select id="poMethod"><option value="bank">Bank transfer</option><option value="upi">UPI</option><option value="paypal">PayPal</option><option value="usdt">USDT</option></select></div>
+    <div class="pf-field"><label>Payout details</label><input type="text" id="poDetails" placeholder="Account number / UPI ID / email / wallet"></div>
+    <div class="pf-msg pf-err" id="poMsg"></div>
+    <div class="pf-actions"><button type="submit" class="ui-btn pf-primary ui-btn-inline">Request payout</button><a href="#" class="ui-btn ui-btn-inline" data-rel="back">Cancel</a></div>
+  </form>
+</div>
+</div>
+
+<!-- ============================================================ NOTIFICATIONS -->
+<div data-role="page" id="notifications" class="pf-page" data-pf-kind="dashboard" data-pf-title="Notifications" data-pf-auth="1">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-pagehead"><h1 class="pf-h1">Notifications</h1><a href="#" class="ui-btn ui-mini ui-btn-inline" id="ntReadAll">Mark all read</a></div>
+  <div id="ntList"><div class="pf-loading">Loading...</div></div>
+</div></div>
+</div>
+
+<!-- ============================================================ SETTINGS -->
+<div data-role="page" id="settings" class="pf-page" data-pf-kind="dashboard" data-pf-title="Settings" data-pf-auth="1">
+<div role="main" class="ui-content"><div class="pf-content">
+  <h1 class="pf-h1">Settings</h1>
+  <div class="pf-card">
+    <h3>Profile</h3>
+    <form id="stProfileForm">
+      <div class="pf-two">
+        <div class="pf-field"><label>Full name</label><input type="text" id="stName"></div>
+        <div class="pf-field"><label>Phone</label><input type="tel" id="stPhone"></div>
+      </div>
+      <div class="pf-field"><label>Country</label>
+        <select id="stCountry"><option value="India">India</option><option value="United States">United States</option><option value="United Kingdom">United Kingdom</option><option value="United Arab Emirates">United Arab Emirates</option><option value="Singapore">Singapore</option><option value="Other">Other</option></select>
+      </div>
+      <div class="pf-field"><label>Email</label><input type="email" id="stEmail" disabled></div>
+      <div class="pf-msg" id="stMsg"></div>
+      <button type="submit" class="ui-btn pf-primary ui-btn-inline">Save profile</button>
+    </form>
+  </div>
+  <div class="pf-card">
+    <h3>Change password</h3>
+    <form id="stPassForm">
+      <div class="pf-field"><label>Current password</label><input type="password" id="stCurPass"></div>
+      <div class="pf-field"><label>New password</label><input type="password" id="stNewPass"></div>
+      <div class="pf-msg" id="stPassMsg"></div>
+      <button type="submit" class="ui-btn ui-btn-inline">Update password</button>
+    </form>
+  </div>
+  <div class="pf-card">
+    <h3>Delete account</h3>
+    <p class="pf-muted pf-small">Permanently deletes your profile, accounts, trades and journal.</p>
+    <div class="pf-field"><label>Confirm with your password</label><input type="password" id="stDelPass"></div>
+    <div class="pf-msg pf-err" id="stDelMsg"></div>
+    <a href="#" class="ui-btn pf-danger ui-btn-inline" id="stDelBtn">Delete my account</a>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ ADMIN -->
+<div data-role="page" id="admin" class="pf-page" data-pf-kind="dashboard" data-pf-title="Admin panel" data-pf-auth="1" data-pf-role="admin">
+<div role="main" class="ui-content"><div class="pf-content">
+  <h1 class="pf-h1">Admin panel</h1>
+  <div class="pf-grid pf-stats" id="adStats"></div>
+  <div class="ui-navbar" id="adTabs">
+    <ul>
+      <li><a href="#" class="ui-btn ui-btn-active" data-tab="traders">Traders</a></li>
+      <li><a href="#" class="ui-btn" data-tab="accounts">Accounts</a></li>
+      <li><a href="#" class="ui-btn" data-tab="challenges">Challenges</a></li>
+      <li><a href="#" class="ui-btn" data-tab="coupons">Coupons</a></li>
+      <li><a href="#" class="ui-btn" data-tab="payments">Payments</a></li>
+      <li><a href="#" class="ui-btn" data-tab="payouts">Payouts</a></li>
+      <li><a href="#" class="ui-btn" data-tab="mt5">MT5 Integration</a></li>
+      <li><a href="#" class="ui-btn" data-tab="kyc">User Verification</a></li>
+      <li><a href="#" class="ui-btn" data-tab="kyc-settings">KYC Settings</a></li>
+      <li><a href="#" class="ui-btn" data-tab="audit">Audit Logs</a></li>
+    </ul>
+  </div>
+  <div id="adPane"><div class="pf-loading">Loading...</div></div>
+</div></div>
+
+<div data-role="popup" id="adChPopup" data-theme="a" class="pf-popup" data-overlay-theme="b" data-transition="pop">
+  <h3 id="adChTitle">New challenge</h3>
+  <form id="adChForm">
+    <input type="hidden" id="adChId">
+    <div class="pf-two">
+      <div class="pf-field"><label>Name</label><input type="text" id="adChName" required></div>
+      <div class="pf-field"><label>Type</label><select id="adChType"><option value="1-step">1-Step</option><option value="2-step">2-Step</option><option value="instant">Instant</option></select></div>
+    </div>
+    <div class="pf-two">
+      <div class="pf-field"><label>Account size ($)</label><input type="number" id="adChSize" required></div>
+      <div class="pf-field"><label>Price ($)</label><input type="number" id="adChPrice" required></div>
+    </div>
+    <div class="pf-two">
+      <div class="pf-field"><label>Profit target %</label><input type="number" id="adChTarget" step="0.1"></div>
+      <div class="pf-field"><label>Phase 2 target % (2-step)</label><input type="number" id="adChTarget2" step="0.1"></div>
+    </div>
+    <div class="pf-two">
+      <div class="pf-field"><label>Daily loss %</label><input type="number" id="adChDaily" step="0.1" required></div>
+      <div class="pf-field"><label>Max drawdown %</label><input type="number" id="adChDd" step="0.1" required></div>
+    </div>
+    <div class="pf-two">
+      <div class="pf-field"><label>Leverage (1:x)</label><input type="number" id="adChLev" required></div>
+      <div class="pf-field"><label>Profit split %</label><input type="number" id="adChSplit" required></div>
+    </div>
+    <div class="pf-field"><label>Minimum trading days</label><input type="number" id="adChDays"></div>
+    <div class="pf-field pf-check"><input type="checkbox" id="adChActive" checked><label for="adChActive">Active (visible to traders)</label></div>
+    <div class="pf-msg pf-err" id="adChMsg"></div>
+    <div class="pf-actions"><button type="submit" class="ui-btn pf-primary ui-btn-inline">Save challenge</button><a href="#" class="ui-btn ui-btn-inline" data-rel="back">Cancel</a></div>
+  </form>
+</div>
+
+<div data-role="popup" id="adCoPopup" data-theme="a" class="pf-popup" data-overlay-theme="b" data-transition="pop">
+  <h3 id="adCoTitle">New coupon</h3>
+  <form id="adCoForm">
+    <input type="hidden" id="adCoId">
+    <div class="pf-field"><label>Code</label><input type="text" id="adCoCode" required></div>
+    <div class="pf-two">
+      <div class="pf-field"><label>Type</label><select id="adCoType"><option value="percent">Percent off</option><option value="fixed">Fixed amount off</option></select></div>
+      <div class="pf-field"><label>Value</label><input type="number" id="adCoValue" required></div>
+    </div>
+    <div class="pf-two">
+      <div class="pf-field"><label>Max uses (0 = unlimited)</label><input type="number" id="adCoMax" value="0"></div>
+      <div class="pf-field"><label>Expires</label><input type="date" id="adCoExp"></div>
+    </div>
+    <div class="pf-field"><label>Limit to challenge (optional)</label><select id="adCoChallenge"><option value="">Any challenge</option></select></div>
+    <div class="pf-field pf-check"><input type="checkbox" id="adCoActive" checked><label for="adCoActive">Active</label></div>
+    <div class="pf-msg pf-err" id="adCoMsg"></div>
+    <div class="pf-actions"><button type="submit" class="ui-btn pf-primary ui-btn-inline">Save coupon</button><a href="#" class="ui-btn ui-btn-inline" data-rel="back">Cancel</a></div>
+  </form>
+</div>
+
+<div data-role="popup" id="adAssignPopup" data-theme="a" class="pf-popup" data-overlay-theme="b" data-transition="pop">
+  <h3>Assign Broker Demo Account</h3>
+  <form id="adAssignForm">
+    <input type="hidden" id="asAccId">
+    <div class="pf-field"><label>MT5 Broker Login ID</label><input type="text" id="asLogin" placeholder="e.g. 50493812" required></div>
+    <div class="pf-field"><label>Broker Server Name</label><input type="text" id="asServer" placeholder="e.g. XMGlobal-MT5 6" required></div>
+    <div class="pf-field"><label>Master/Investor Password (optional)</label><input type="password" id="asPass" placeholder="••••••••"></div>
+    <div class="pf-msg pf-err" id="asMsg"></div>
+    <div class="pf-actions"><button type="submit" class="ui-btn pf-primary ui-btn-inline">Assign Account</button><a href="#" class="ui-btn ui-btn-inline" data-rel="back">Cancel</a></div>
+  </form>
+</div>
+</div>
+
+<!-- ============================================================ KYC VERIFICATION -->
+<div data-role="page" id="kyc" class="pf-page" data-pf-kind="dashboard" data-pf-title="Identity &amp; Face Verification" data-pf-auth="1">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-pagehead">
+    <div>
+      <h1 class="pf-h1">Identity &amp; Face Verification (KYC)</h1>
+      <p class="pf-sub">Verified identity protects your BAPAT TRADER / PropEdge funded account and payouts.</p>
+    </div>
+    <div id="kycStatusBadge"></div>
+  </div>
+  <div id="kycBody"><div class="pf-loading">Loading verification status...</div></div>
+</div></div>
+</div>
+
+<!-- ============================================================ ABOUT -->
+<div data-role="page" id="about" class="pf-page" data-pf-kind="public" data-pf-title="About PropEdge">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-pagehead">
+    <div>
+      <h1 class="pf-h1">About PropEdge</h1>
+      <p class="pf-sub">Pioneering Next-Generation Proprietary Trading &amp; Financial Engineering.</p>
+    </div>
+  </div>
+  <div class="pf-grid" style="margin-bottom:20px;">
+    <div class="pf-card">
+      <h3>Institutional Liquidity</h3>
+      <p class="pf-muted">PropEdge partners with leading tier-1 liquidity providers to deliver ultra-low spreads, sub-millisecond execution speeds, and institutional depth across Forex, Metals, Energy, Indices, and Digital Assets.</p>
+    </div>
+    <div class="pf-card">
+      <h3>Proprietary Capital</h3>
+      <p class="pf-muted">We identify disciplined, consistent market operators worldwide. Our multi-stage evaluation programmes reward true edge with capital allocations up to $200,000 and profit splits up to 90%.</p>
+    </div>
+    <div class="pf-card">
+      <h3>Automated Risk Engine</h3>
+      <p class="pf-muted">Our server-side risk surveillance engine calculates equity high-water marks, daily starting equity thresholds, and trailing drawdowns using exact decimal arithmetic to ensure equitable rule enforcement.</p>
+    </div>
+  </div>
+  <div class="pf-card">
+    <h3>Our Architecture &amp; Core Mission</h3>
+    <p>Founded by quantitative engineers and prop trading veterans, PropEdge solves the friction between traditional brokerage software and modern browser-based trading terminals. With integrated TradingView Lightweight Charts, modular broker execution adapters (MetaApi, MT5 Manager, and FIX protocol), and automated payout rails, PropEdge offers an uncompromising trading ecosystem.</p>
+    <div class="pf-cta" style="margin-top:14px;">
+      <a href="#challenges" class="ui-btn pf-primary ui-btn-inline">Explore Challenges</a>
+      <a href="#markets" class="ui-btn ui-btn-inline">Launch Web Terminal</a>
+    </div>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ PRICING -->
+<div data-role="page" id="pricing" class="pf-page" data-pf-kind="public" data-pf-title="Pricing & Plans">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-pagehead">
+    <div>
+      <h1 class="pf-h1">Challenge Pricing &amp; Comparison</h1>
+      <p class="pf-sub">Transparent, one-time evaluation fees with no monthly subscriptions or hidden charges.</p>
+    </div>
+  </div>
+  <div class="pf-tablewrap">
+    <table class="pf-table">
+      <thead>
+        <tr>
+          <th>Tier</th>
+          <th>Size</th>
+          <th>Fee</th>
+          <th>Profit Target</th>
+          <th>Daily Loss</th>
+          <th>Max Drawdown</th>
+          <th>Leverage</th>
+          <th>Profit Split</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><b>Starter 5K</b></td><td>$5,000</td><td>$39</td><td>8% (Ph 1) / 5% (Ph 2)</td><td>5%</td><td>10%</td><td>1:100</td><td>80%</td><td><a href="#checkout" class="ui-btn ui-mini pf-primary ui-btn-inline pf-buy" data-id="1">Select</a></td></tr>
+        <tr><td><b>Standard 10K</b></td><td>$10,000</td><td>$79</td><td>8% (Ph 1) / 5% (Ph 2)</td><td>5%</td><td>10%</td><td>1:100</td><td>80%</td><td><a href="#checkout" class="ui-btn ui-mini pf-primary ui-btn-inline pf-buy" data-id="2">Select</a></td></tr>
+        <tr><td><b>Advanced 25K</b></td><td>$25,000</td><td>$169</td><td>8% (Ph 1) / 5% (Ph 2)</td><td>5%</td><td>10%</td><td>1:100</td><td>80%</td><td><a href="#checkout" class="ui-btn ui-mini pf-primary ui-btn-inline pf-buy" data-id="3">Select</a></td></tr>
+        <tr><td><b>Pro 50K</b></td><td>$50,000</td><td>$299</td><td>8% (Ph 1) / 5% (Ph 2)</td><td>5%</td><td>10%</td><td>1:100</td><td>85%</td><td><a href="#checkout" class="ui-btn ui-mini pf-primary ui-btn-inline pf-buy" data-id="4">Select</a></td></tr>
+        <tr><td><b>Pro 100K</b></td><td>$100,000</td><td>$499</td><td>8% (Ph 1) / 5% (Ph 2)</td><td>5%</td><td>10%</td><td>1:100</td><td>85%</td><td><a href="#checkout" class="ui-btn ui-mini pf-primary ui-btn-inline pf-buy" data-id="5">Select</a></td></tr>
+        <tr><td><b>Elite 200K</b></td><td>$200,000</td><td>$899</td><td>8% (Ph 1) / 5% (Ph 2)</td><td>5%</td><td>10%</td><td>1:100</td><td>90%</td><td><a href="#checkout" class="ui-btn ui-mini pf-primary ui-btn-inline pf-buy" data-id="6">Select</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ NEWS & AI -->
+<div data-role="page" id="news" class="pf-page" data-pf-kind="public" data-pf-title="Market News & AI Signals">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-pagehead">
+    <div>
+      <h1 class="pf-h1">Market Intelligence &amp; AI Analytics</h1>
+      <p class="pf-sub">Real-time financial headlines and 1D CNN quantitative market regime classification.</p>
+    </div>
+  </div>
+  <div class="pf-card" style="margin-bottom:16px;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+      <div>
+        <h3 style="margin:0;">PropEdge CNN Time-Series Alpha Engine</h3>
+        <p class="pf-muted pf-small" style="margin:2px 0 0;">Deep-learning regime detection trained on multi-asset OHLCV tick data.</p>
+      </div>
+      <span class="pf-badge pf-safe">Model Online (v2.4)</span>
+    </div>
+    <div class="pf-grid pf-stats" style="margin-top:14px;">
+      <div class="pf-card pf-stat"><label>Bullish Probability</label><b style="color:var(--profit);">68.4%</b></div>
+      <div class="pf-card pf-stat"><label>Bearish Probability</label><b style="color:var(--loss);">21.2%</b></div>
+      <div class="pf-card pf-stat"><label>Neutral Regime</label><b>10.4%</b></div>
+      <div class="pf-card pf-stat"><label>Confidence Score</label><b>87.5 / 100</b></div>
+    </div>
+  </div>
+
+  <h2 class="pf-h2">Global Macro Headlines</h2>
+  <div class="pf-grid" id="newsGrid">
+    <div class="pf-card">
+      <div style="display:flex; justify-content:space-between;"><span class="pf-badge pf-info">FOREX</span><small class="pf-muted">10m ago</small></div>
+      <h4 style="margin:8px 0 4px;">Federal Reserve Holds Interest Rates Steady, Signals Gradual Quantitative Easing</h4>
+      <p class="pf-muted pf-small">US Dollar Index (DXY) consolidates around key support as central bank governors outline forward balance sheet tapering.</p>
+    </div>
+    <div class="pf-card">
+      <div style="display:flex; justify-content:space-between;"><span class="pf-badge pf-safe">METALS</span><small class="pf-muted">35m ago</small></div>
+      <h4 style="margin:8px 0 4px;">Gold (XAU/USD) Climbs to Historic Highs Amid Geopolitical Hedging</h4>
+      <p class="pf-muted pf-small">Spot gold tests upper trendline channels with institutional sovereign fund accumulations pushing spot liquidity.</p>
+    </div>
+    <div class="pf-card">
+      <div style="display:flex; justify-content:space-between;"><span class="pf-badge pf-info">CRYPTO</span><small class="pf-muted">2h ago</small></div>
+      <h4 style="margin:8px 0 4px;">Bitcoin Holds Ground Above $96,000 as Institutional ETF Inflows Surge</h4>
+      <p class="pf-muted pf-small">Net asset value across global spot cryptocurrency exchange-traded products records seven consecutive positive sessions.</p>
+    </div>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ CONTACT -->
+<div data-role="page" id="contact" class="pf-page" data-pf-kind="public" data-pf-title="Contact PropEdge">
+<div role="main" class="ui-content"><div class="pf-content">
+  <div class="pf-pagehead">
+    <div>
+      <h1 class="pf-h1">Contact &amp; Support</h1>
+      <p class="pf-sub">Our dedicated trading operations desk is available 24/7.</p>
+    </div>
+  </div>
+  <div class="pf-grid">
+    <div class="pf-card">
+      <h3>Trading Operations Desk</h3>
+      <p class="pf-muted">Email: <b>support@propedge.trading</b></p>
+      <p class="pf-muted">Technical Desk: <b>tech@propedge.trading</b></p>
+      <p class="pf-muted">Hours: 24 hours / 7 days a week</p>
+      <div class="pf-demo" style="margin-top:12px;"><b>Response SLA:</b> Under 15 minutes for trading terminal queries, order reconciliation, and account provisioning tickets.</div>
+    </div>
+    <div class="pf-card">
+      <h3>Send an Inquiry</h3>
+      <div class="pf-field"><label>Your Name</label><input type="text" placeholder="Full name"></div>
+      <div class="pf-field"><label>Your Email</label><input type="email" placeholder="you@domain.com"></div>
+      <div class="pf-field"><label>Subject</label><input type="text" placeholder="Account / Evaluation Inquiry"></div>
+      <div class="pf-field"><label>Message</label><textarea rows="4" placeholder="How can our desk assist you?"></textarea></div>
+      <button type="button" class="ui-btn pf-primary ui-btn-inline" onclick="App.toast('Thank you! Message received by desk.', 'ok')">Submit Inquiry</button>
+    </div>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ TERMS -->
+<div data-role="page" id="terms" class="pf-page" data-pf-kind="public" data-pf-title="Terms & Conditions">
+<div role="main" class="ui-content"><div class="pf-content">
+  <h1 class="pf-h1">Terms and Conditions</h1>
+  <div class="pf-card">
+    <h3>1. General Terms</h3>
+    <p class="pf-muted">PropEdge operates a proprietary trading evaluation programme designed to assess the trading proficiency of individual participants using simulated virtual capital. All trading accounts provided during Phase 1, Phase 2, and Funded stages utilize simulated broker demo feeds.</p>
+    <h3>2. Evaluation Rules</h3>
+    <p class="pf-muted">Participants agree to comply with the rules set forth in their challenge contract, including maximum daily loss limits (5%), overall maximum drawdowns (10%), and minimum trading days. Breaching these limits results in immediate challenge termination.</p>
+    <h3>3. Payouts &amp; Rewards</h3>
+    <p class="pf-muted">Funded accounts are eligible for performance payouts corresponding to the contracted profit split (up to 90%). Payout requests are subject to risk desk review and identity verification (KYC).</p>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ PRIVACY -->
+<div data-role="page" id="privacy" class="pf-page" data-pf-kind="public" data-pf-title="Privacy Policy">
+<div role="main" class="ui-content"><div class="pf-content">
+  <h1 class="pf-h1">Privacy Policy</h1>
+  <div class="pf-card">
+    <h3>Data Collection &amp; Protection</h3>
+    <p class="pf-muted">PropEdge adheres to international data protection principles. We collect only necessary contact details, trade telemetry, and encrypted identity verification tokens required for account provisioning and compliance.</p>
+    <h3>Encryption &amp; Security</h3>
+    <p class="pf-muted">All sensitive credentials, API keys, and trading tokens are encrypted at rest using industry-standard AES-256-GCM algorithms. We never sell or distribute customer information to unauthorized third parties.</p>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ REFUND -->
+<div data-role="page" id="refund" class="pf-page" data-pf-kind="public" data-pf-title="Refund Policy">
+<div role="main" class="ui-content"><div class="pf-content">
+  <h1 class="pf-h1">Refund Policy</h1>
+  <div class="pf-card">
+    <h3>Challenge Fee Refund Terms</h3>
+    <p class="pf-muted">Evaluation challenge fees are refundable upon successful completion of Phase 1 and Phase 2 evaluations, credited alongside the trader's first successful profit payout on their funded account.</p>
+    <h3>Dispute &amp; Cancellation</h3>
+    <p class="pf-muted">Once a challenge has been traded or order execution has commenced on the provisioned account, registration fees become non-refundable due to immediate server provisioning costs.</p>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ RISK DISCLOSURE -->
+<div data-role="page" id="risk-disclosure" class="pf-page" data-pf-kind="public" data-pf-title="Risk Disclosure">
+<div role="main" class="ui-content"><div class="pf-content">
+  <h1 class="pf-h1">Risk Disclosure Statement</h1>
+  <div class="pf-card">
+    <div class="pf-demo" style="margin-bottom:14px; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#f87171;">
+      <b>HIGH-RISK WARNING:</b> Trading foreign exchange, derivatives, precious metals, and digital assets involves substantial risk of loss and is not suitable for all investors.
+    </div>
+    <p class="pf-muted">PropEdge provides simulated trading accounts for educational and performance evaluation purposes only. Past performance does not guarantee future results. Virtual balances do not constitute real currency deposits.</p>
+  </div>
+</div></div>
+</div>
+
+<!-- ============================================================ KYC POLICY -->
+<div data-role="page" id="kyc-policy" class="pf-page" data-pf-kind="public" data-pf-title="KYC & AML Policy">
+<div role="main" class="ui-content"><div class="pf-content">
+  <h1 class="pf-h1">KYC &amp; AML Compliance Policy</h1>
+  <div class="pf-card">
+    <h3>Identity Verification Requirements</h3>
+    <p class="pf-muted">In compliance with global Anti-Money Laundering (AML) standards and Know Your Customer (KYC) regulations, traders passing evaluation stages must complete identity verification prior to receiving funded account access and payout disbursements.</p>
+    <h3>Verification Workflow</h3>
+    <p class="pf-muted">1. Government-issued photo identification (Passport, National ID, or Driving License)<br>2. Live selfie facial matching with biometric liveness detection<br>3. Proof of address (utility bill or bank statement issued within 90 days).</p>
+  </div>
+</div></div>
+</div>
+
+<script src="vendor/jquery/jquery.min.js"></script>
+<script src="js/config.js"></script>
+<script src="vendor/jqm/jquery.mobile-1.4.3.min.js"></script>
+<script src="vendor/chartjs/chart.umd.min.js"></script>
+<script src="vendor/lightweight-charts/lightweight-charts.standalone.production.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pg-public.js"></script>
+<script src="js/pg-auth.js"></script>
+<script src="js/pg-challenges.js"></script>
+<script src="js/pg-dashboard.js"></script>
+<script src="js/pg-accounts.js"></script>
+<script src="js/pg-trade.js"></script>
+<script src="js/pg-history.js"></script>
+<script src="js/pg-journal.js"></script>
+<script src="js/pg-analytics.js"></script>
+<script src="js/pg-calendar.js"></script>
+<script src="js/pg-risk.js"></script>
+<script src="js/pg-markets.js"></script>
+<script src="js/pg-payouts.js"></script>
+<script src="js/pg-notifications.js"></script>
+<script src="js/pg-settings.js"></script>
+<script src="js/pg-kyc.js"></script>
+<script src="js/pg-admin.js"></script>
+<script>App.boot();</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+.env
+node_modules/
+propedge/node_modules/
+propedge/data/jwt-secret.txt
+propedge/data/enc-key.txt
+propedge-pages/
+*.log
