@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: propedge-prop-firm
+    runtime: docker
+    repo: https://github.com/yashbapat939/propedge-prop-firm
+    branch: main
+    plan: free
+    healthCheckPath: /api/markets/status
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3000"
+      - key: TRADING_PROVIDER
+        value: MOCK
+      - key: KYC_PROVIDER
+        value: mock_kyc
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ENCRYPTION_KEY
+        generateValue: true
